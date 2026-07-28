@@ -2,6 +2,15 @@
 
 **Category:** `research-intel` · **Status:** ported, unit-tested, live-verified 2026-07-28 · **Owner:** Peter Satchell / satchell.ai
 
+> **About the published worked example.** `test-run.json` is raw, unreviewed machine
+> output. It is published to demonstrate the output format and the provenance system —
+> not as research anyone should rely on. No claim in it has been human-arbitrated;
+> several are tagged `✓` (single-source) or `■` (conflicting or unverifiable) precisely
+> because they did not hold up under the red-team rounds. Nothing in it should be read
+> as a factual assertion about the company named as the target. A real engagement ends
+> with human arbitration — this file stops at the step before that, on purpose, because
+> that step is the product.
+
 ## What this is
 
 The standalone Python port of [`twin-crucible-dossier`](../twin-crucible-dossier/),
@@ -64,6 +73,34 @@ python dossier_engine.py --target "Acme Corp" --output result.json   # save full
 Progress logs print to stderr as each phase completes; the final JSON
 (target, final prose package, full master dossier, round-by-round log)
 goes to stdout or `--output`.
+
+## Cost
+
+This script bills **your** Anthropic account, not the author's. `AsyncAnthropic()` reads
+`ANTHROPIC_API_KEY` from your environment and `main()` exits if it is unset — there is no
+shared key, hosted endpoint, or fallback credential anywhere in it.
+
+A full run is 19 API calls against `claude-sonnet-5`: two independent research passes, an
+initial merge, five red-team rounds of three calls each, and a final packaging pass.
+
+**Measured from the 2026-07-28 verification run** (console usage export, not an estimate):
+
+| | |
+|---|---|
+| Input tokens | 198,902 |
+| Output tokens | 186,750 |
+| Wall-clock | 24 minutes |
+| Cost | **$2.27** |
+
+Priced at $2 / $10 per MTok — Sonnet 5 introductory rates through 2026-08-31, rising to
+$3 / $15 after, which puts the same run near $3.40. Cost scales with how much has been
+written about the target: a well-documented public company costs more than a small private
+one, because the master dossier grows every round and is re-sent to all three calls in the
+next one.
+
+Two thirds of the spend is input, almost all of it that re-sent dossier. No prompt caching
+is used yet; a cache breakpoint on the master would cut roughly 10-15% at these sizes and
+more on longer runs. Worth doing, not yet done.
 
 ## Testing
 
