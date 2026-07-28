@@ -1,0 +1,36 @@
+# Secrets — never commit these. If one ever lands in a commit,
+# treat it as leaked and rotate it, don't just delete the file.
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs and local scratch
+*.log
+scratch/
+
+# Scanner output from local runs — checked-in reports live in
+# agents/it-ops/repo-sentinel/reports/ and are added deliberately
+/reports/
