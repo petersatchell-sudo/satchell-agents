@@ -1,0 +1,86 @@
+# Dossier Engine (standalone port)
+
+**Category:** `research-intel` · **Status:** ported, unit-tested, NOT yet live-run · **Owner:** Peter Satchell / satchell.ai
+
+## What this is
+
+The standalone Python port of [`twin-crucible-dossier`](../twin-crucible-dossier/),
+per this repo's own `ROADMAP.md`: *"the version that actually proves 'I can
+ship an agent,' not just 'I can prompt one well inside a specific tool.'"*
+
+Same architecture as the original Workflow-tool script — independent
+dual-agent research, initial merge, 5-round adversarial red-team, final
+packaging, per-claim provenance tagging — reimplemented as a plain Python
+CLI against the Anthropic SDK directly, so it runs from a terminal or a
+scheduled job instead of only inside a Claude Code / Cowork session.
+
+## Honest status — read this before it goes on a resume
+
+| Piece | Status |
+|---|---|
+| Orchestration logic, schemas, prompts | Ported, syntax-verified |
+| `validate.py` output-integrity checks | **Unit-tested — 13/13 passing** (`test_validate.py`, no API needed) |
+| Actual end-to-end run against the real API | **Not yet done.** No API key was available in the sandbox this was built in. |
+
+Do not describe this as "shipped," "deployed," or "working in production"
+until you've run it at least once end-to-end with your own
+`ANTHROPIC_API_KEY` and read the output. Once you have, this is a strong,
+honest resume line — porting a multi-stage adversarial pipeline out of a
+tool-specific Workflow script into a standalone, tested CLI is real
+engineering. Before that first run, it's accurately described as "ported
+and unit-tested; live-verification pending."
+
+## Design note — same-model, not cross-model
+
+"Prime" and "Counter" are two prompts sent to the *same* model (`claude-sonnet-5`
+by default) — not two different providers. The real Twin Crucible client
+engagements (TBS, etc.) used actual Claude + Gemini cross-model verification,
+run by a human across two separate tools. That's real, and it's a different
+(and arguably stronger) design than this automated single-model script.
+
+**For a resume or an interview: call this "dual-agent adversarial
+verification," not "multi-model" or "cross-model."** The distinction matters
+if anyone asks a follow-up question — this port doesn't call Gemini.
+Wiring in a real second model here is a legitimate next iteration if you
+want the automated version to match the client-proven design, not something
+this port already does.
+
+## Running it
+
+```bash
+pip install -r requirements.txt
+export ANTHROPIC_API_KEY="your key here"
+
+python dossier_engine.py --target "Acme Corp" --context "referred by a mutual contact"
+python dossier_engine.py --target "Acme Corp" --output result.json   # save full JSON instead of printing
+```
+
+Progress logs print to stderr as each phase completes; the final JSON
+(target, final prose package, full master dossier, round-by-round log)
+goes to stdout or `--output`.
+
+## Testing
+
+```bash
+pytest test_validate.py -v
+```
+
+13 tests, no network or API key required — covers schema-adjacent integrity
+checks (unique claim IDs, valid provenance tags, non-empty required fields)
+that a JSON Schema alone won't catch. `dossier_engine.py` calls
+`validate_master()` after every merge step and logs (not blocks) any
+problems found — a safety net, not a gate.
+
+## Known deliberate change from the original
+
+The original Workflow-tool script had a typo carried into the Red-Team
+Rounds prompt: "CURRENT MASTER DOSSORY" instead of "DOSSIER" (tracked in the
+repo's `ROADMAP.md`). Fixed here as part of the port.
+
+## What's NOT in this port yet
+
+- Scheduling / autonomous runs (that's Repo Sentinel's Stage 2, and would
+  apply here too eventually)
+- Real cross-model (Claude + Gemini) verification — see design note above
+- Retry/backoff handling for API errors — a first pass would benefit from
+  wrapping `call_agent()` calls with basic retry logic before any unattended use

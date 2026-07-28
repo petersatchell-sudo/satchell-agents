@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/ship_tonight/dossier-engine
+collecting ... collected 13 items
+
+test_validate.py::test_valid_master_has_no_problems PASSED               [  7%]
+test_validate.py::test_non_dict_master_is_flagged PASSED                 [ 15%]
+test_validate.py::test_missing_top_level_keys_are_flagged PASSED         [ 23%]
+test_validate.py::test_claims_not_a_list_is_flagged PASSED               [ 30%]
+test_validate.py::test_empty_claims_list_is_flagged PASSED               [ 38%]
+test_validate.py::test_claim_missing_required_key_is_flagged PASSED      [ 46%]
+test_validate.py::test_invalid_provenance_tag_is_flagged PASSED          [ 53%]
+test_validate.py::test_all_four_valid_provenance_tags_pass PASSED        [ 61%]
+test_validate.py::test_duplicate_claim_ids_are_flagged PASSED            [ 69%]
+test_validate.py::test_empty_claim_text_is_flagged PASSED                [ 76%]
+test_validate.py::test_empty_claim_note_is_flagged PASSED                [ 84%]
+test_validate.py::test_open_questions_not_a_list_is_flagged PASSED       [ 92%]
+test_validate.py::test_multiple_problems_all_reported_not_just_first PASSED [100%]
+
+============================== 13 passed in 0.03s ==============================
