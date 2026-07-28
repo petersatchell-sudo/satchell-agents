@@ -8,14 +8,28 @@ These aren't demos. Each agent here is built to do real work first (client engag
 
 Agents are organized by what they *do*, not which client or project they came from — the idea is a roster of specialists, not a pile of one-off scripts.
 
-- **[`research-intel/`](./agents/research-intel/)** — finding out the truth about something, with independent, adversarial verification. Current resident: [`twin-crucible-dossier`](./agents/research-intel/twin-crucible-dossier/), the flagship dual-agent research and red-teaming engine.
+- **[`research-intel/`](./agents/research-intel/)** — finding out the truth about something, with independent, adversarial verification.
+  - [`twin-crucible-dossier`](./agents/research-intel/twin-crucible-dossier/) — the flagship dual-agent research and red-teaming engine. Ships as the original Workflow script plus a [standalone Python port](./agents/research-intel/twin-crucible-dossier/standalone/).
+  - [`authentic-touchstone`](./agents/research-intel/authentic-touchstone/) — the adversarial verification skill underneath the red-team rounds. Returns a scored verdict, a per-claim provenance tag, and a fix list.
+- **[`it-ops/`](./agents/it-ops/)** — real enterprise IT/sysadmin automation.
+  - [`repo-sentinel`](./agents/it-ops/repo-sentinel/) — read-and-flag secret and hygiene scanner for public repos. Wraps gitleaks + trufflehog3, never mutates the target.
+  - [`ticket-triage-assistant`](./agents/it-ops/ticket-triage-assistant/) — two-agent ticket triage: a supervisor drafts, a context-isolated reviewer independently checks it against a rubric before an engineer sees it.
 - **[`client-delivery/`](./agents/client-delivery/)** — turning verified research or internal drafts into client-ready output. No residents published yet.
 - **[`content-marketing/`](./agents/content-marketing/)** — turning real shipped work into build-in-public content. No residents published yet.
-- **[`it-ops/`](./agents/it-ops/)** — real enterprise IT/sysadmin automation. No residents published yet.
 
 ## Status
 
-Everything currently in this repo runs as a **Cowork/Claude Code Workflow script** — it executes when a Claude session with the `Workflow` tool invokes it, not as a standing, independently-deployed service. See [ROADMAP.md](./ROADMAP.md) for what "standalone" looks like next.
+Honest per-agent state, because "it's on GitHub" and "it's been run" are different claims:
+
+| Agent | State |
+|---|---|
+| `twin-crucible-dossier` (Workflow script) | Runs as a **Cowork/Claude Code Workflow script** — it executes when a Claude session with the `Workflow` tool invokes it, not as a standing service. |
+| `twin-crucible-dossier/standalone` | Ported to a plain Python CLI. `validate.py` is unit-tested (13/13). **End-to-end run against the live API not yet performed.** |
+| `authentic-touchstone` | Skill definition, portable across pipelines. Used as an embedded stage rather than a standing service. |
+| `repo-sentinel` | Stage 1 of 4 — manual, read-only. Run against this repo; see its checked-in scan reports. Scheduling and the classifier layer are not built. |
+| `ticket-triage-assistant` | Genericized from a system that ran on a live enterprise support queue through four internal versions. Published as an architecture, not a drop-in config. |
+
+See [ROADMAP.md](./ROADMAP.md) for what "standalone" looks like next.
 
 ## License
 
