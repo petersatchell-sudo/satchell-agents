@@ -1,0 +1,398 @@
+{
+  "target": "Patagonia",
+  "final": "# Twin Crucible Arbitration Package: Patagonia\n### Prepared for Peter Satchell — Final Human-in-the-Loop Review\n\n---\n\n## 1. Executive Summary\n\nPatagonia is a mission-locked, trust-owned outdoor apparel company (~$1-1.5B revenue) with a governance structure explicitly designed to resist acquisition, IPO, and — plausibly — conventional efficiency-framed vendor pitches; any satchell.ai approach needs to be reframed around environmental/mission impact rather than growth or cost savings. The single biggest weakness in this dossier, and the first thing to fix before any outreach, is that after five full research rounds there is still no named IT/technology decision-maker, no verified current AI posture, and no confirmed tech stack — meaning we do not yet know who to talk to or what pain point to lead with. Critically, this entire dossier was built through two AI agents' independently converging recollections with zero live web verification; every \"✓✓\" tag reflects cross-agent recollection consensus, not source-checked fact, so this package should be treated as a directional briefing, not a verified brief, until a live search pass is run. The strongest, most durable material for a pitch is Patagonia's activism history and trust/nonprofit structure (well-corroborated), which suggests any engagement should be framed as sustainability-analytics or supply-chain-transparency enablement tied to its own stated (but unverified) 2025 carbon-neutrality commitment. Recommend a short live-verification sprint (org chart/LinkedIn for decision-maker, patagonia.com for current tech/transparency programs, one pulled article for the 2022 restructuring) before any pitch deck or outreach email goes out.\n\n---\n\n## 2. Full Claims List by Category\n\n### Company Overview\n\n- **C1** — Founding facts (Ventura, Chouinard, 1973). Provenance: ✓✓. Confidence: high consensus, but recollection-based only; treat as very likely accurate.\n- **C29** — Patagonia Provisions food line adds operational complexity. Provenance: ✓✓. Confidence: solid, low pitch-relevance risk.\n\n### Leadership / Ownership Structure\n\n- **C2** — 2022 trust/Holdfast transfer of voting/non-voting stock. Provenance: ✓✓. Confidence: high consensus; candidate source (C46) not yet pulled.\n- **C5** — Ryan Gellert CEO since 2020, prior EMEA lead. Provenance: ✓✓. Confidence: solid.\n- **C16** — Leadership messaging emphasizes activism over tech strategy. Provenance: ⊕. Confidence: interpretive impression, not documented.\n- **C17** — Trust structure implies slower, relationship-driven sales cycle. Provenance: ⊕. Confidence: interpretive inference only.\n- **C20** — Governance authority may sit with Trust board, not just CEO. Provenance: ⊕. Confidence: judgment call, needs Peter's read.\n- **C30** — Gellert's Black Diamond title (CEO/GM/President/subsidiary-President — four competing theories). Provenance: ■. Confidence: unresolved, do not use any title.\n- **C35** — Rose Marcario tenure, 2016 Election Day closures. Provenance: ✓✓. Confidence: solid.\n- **C37** — Chouinard family may retain effective control despite ceding equity. Provenance: ⊕. Confidence: low, single-agent, unattributed.\n- **C39** — 2%/98% voting/non-voting equity split. Provenance: ✓✓. Confidence: solid consensus, unverified primary source.\n- **C41** — Gellert's alleged Mammut/Timberland stints. Provenance: ■. Confidence: actively contradicted, likely conflation risk — do not use.\n\n### Financials\n\n- **C3** — Revenue ~$1-1.5B, distinct from $3B valuation. Provenance: ✓✓. Confidence: broad order-of-magnitude only; C49 suggests low end more likely.\n- **C27** — ~$3B valuation at 2022 transfer. Provenance: ✓✓. Confidence: solid consensus, candidate source unpulled.\n- **C34** — Amer Sports IPO pricing/proceeds detail. Provenance: ✓✓. Confidence: solid consensus, no live SEC/IR pull.\n- **C49** — Revenue may be closer to $1B than $1.5B. Provenance: ✓. Confidence: low, single-agent, no source.\n\n### Buying Signal / Pain Points\n\n- **C4** — Trust structure prevents sale/acquisition/IPO. Provenance: ✓✓. Confidence: solid, directly relevant to deal framing.\n- **C10** — No public evidence of AI/IT procurement activity. Provenance: ✓✓. Confidence: this is an unverified absence, not a checked negative — needs live search before relying on it.\n- **C11** — Plausible AI use cases in sustainability/forecasting/personalization. Provenance: ⊕. Confidence: speculative hook, unconfirmed.\n- **C19** — No named IT/tech decision-maker identified. Provenance: ✓. Confidence: this is a confirmed gap in research, the dossier's biggest weakness.\n- **C28** — Tin Shed Ventures (in-house VC arm). Provenance: ✓✓. Confidence: solid.\n\n### Tech Stack\n\n- **C8** — Omnichannel model implies moderately complex stack, no vendors confirmed. Provenance: ⊕. Confidence: pure inference, weakened this round.\n- **C42** — Worn Wear resale partner (eBay vs. Yerdle, disputed). Provenance: ■. Confidence: unresolved, do not cite either name.\n\n### Culture-Fit\n\n- **C6** — Footprint Chronicles transparency program, current status unknown. Provenance: ■. Confidence: unresolved, requires live site check, do not name in outreach.\n- **C14** — Mission-driven, anti-consumerist brand identity (\"Don't Buy This Jacket\"). Provenance: ✓✓. Confidence: solid, strong pitch-framing asset.\n- **C15** — Anti-consumerist identity may create friction with growth-framed pitch. Provenance: ⊕. Confidence: interpretive, needs Peter's judgment.\n- **C23** — Patagonia Action Works activism platform. Provenance: ✓✓. Confidence: solid.\n- **C24** — 1% for the Planet (2002). Provenance: ✓✓. Confidence: solid.\n- **C26** — \"Let My People Go Surfing\" management philosophy. Provenance: ✓✓. Confidence: solid.\n- **C31** — Mission statement evolution (~2018-2019). Provenance: ✓✓. Confidence: solid.\n- **C36** — 2017 Bears Ears lawsuit and homepage banner. Provenance: ✓✓. Confidence: solid.\n\n### Pain Points\n\n- **C7** — Worn Wear resale/repair program creates reverse-logistics complexity. Provenance: ✓. Confidence: solid core claim, sub-details disputed.\n- **C18** — Nonprofit structure may reduce discretionary consulting appetite. Provenance: ⊕. Confidence: interpretive, key risk framing for Peter.\n- **C43** — Worn Wear branding/expansion ~2017. Provenance: ✓. Confidence: low, single-agent, unverified.\n- **C44** — ~2025 self-imposed carbon-neutrality target. Provenance: ✓✓. Confidence: solid consensus, no primary source, good pitch hook if verified.\n\n### Competitors\n\n- **C9** — Competitor landscape (North Face, Arc'teryx, REI, Columbia, Cotopaxi). Provenance: ✓. Confidence: solid, useful positioning context.\n- **C22** — Amer Sports NYSE IPO Feb 2024. Provenance: ✓✓. Confidence: solid consensus, no live pull.\n- **C40** — Amer Sports pre-IPO ownership consortium. Provenance: ✓. Confidence: low, single-agent.\n\n### Risk\n\n- **C13** — No Patagonia-specific Xinjiang/labor-sourcing finding. Provenance: ■. Confidence: permanently open, do not use removed leads.\n- **C32** — Holdfast Collective's 501(c)(4) political-spending capacity. Provenance: ✓✓. Confidence: solid, structural fact.\n- **C38** — Chouinard family gift-tax figure (~$17M vs ~$17.5M). Provenance: ■. Confidence: unresolved, close-but-not-matching figures.\n- **C45** — Sourcing-hygiene gap: no dated article ever pulled for Sept 2022 cluster. Provenance: ✓. Confidence: confirmed process gap, partially addressed by C46.\n- **C46** — Candidate source: NYT/David Gelles, Sept 14 2022. Provenance: ✓✓. Confidence: strong candidate lead, but NOT yet verified — must be pulled before citing.\n- **C47** — Meta-finding: no live search ever performed across all five rounds. Provenance: ✓✓. Confidence: this is the most important disclosure in the entire package.\n\n---\n\n## 3. ARBITRATE THESE\n\nThe following claims carry a ⊕ (inference/interpretation) or ■ (unresolved conflict) tag and require your direct judgment call, since no amount of further AI cross-checking will resolve them without either a live source pull or your own business judgment.\n\nOn interpretation and framing (⊕): Do you agree that Patagonia's anti-consumerist brand identity (C15) makes a growth-or-efficiency-framed AI pitch risky, and if so, do you want the entire outreach reframed around environmental/mission impact from the outset? Do you believe the trust/nonprofit governance structure (C17, C18, C20) genuinely means slower sales cycles and lower discretionary budget appetite, or is that an overcautious AI-generated assumption you'd override based on your own experience with mission-driven enterprises? Is the theory that Chouinard family retains informal control via the Trust board (C37) something you want investigated further, or is it irrelevant to how you'd approach the deal? Is the inferred tech-stack complexity (C8) and the speculative AI use-case list (C11) worth including in a pitch deck as \"possible hooks,\" or too speculative to show a prospect?\n\nOn unresolved factual conflicts (■): Do you want to authorize a live check of patagonia.com before using any language about the Footprint Chronicles transparency program (C6), given the agents cannot agree whether it still exists under that name? Should we run an actual live search (job boards, LinkedIn, press releases) to verify whether Patagonia has any current AI/IT hiring or procurement activity, rather than relying on the unverified absence in C10? Do you want to greenlight a dedicated search for a named Patagonia IT/technology decision-maker (C19) before any outreach, given this is the dossier's single biggest gap? Which version of Ryan Gellert's Black Diamond title (CEO, General Manager, President, or subsidiary-President) — if any — should we attempt to verify via his official bio before using his background in any pitch material (C30)? Should we treat the Mammut/Timberland claim about Gellert's career (C41) as dead until an authoritative bio is pulled, given one agent now actively contradicts it? Do you want the Worn Wear third-party partner question (C42, eBay vs. Yerdle) resolved via a live search, or dropped from any tech-stack narrative entirely? Is the Chouinard family gift-tax figure (C38, ~$17M vs ~$17.5M) worth pursuing further, or is it too minor and too shaky to matter for this engagement?\n\n---\n\n## 4. Suggested Opening Angle\n\n**This is a suggestion for Peter to sanity-check, not a script.** Given Patagonia's deeply held anti-consumerist, activism-first identity and its structural inability to be acquired or taken public, an opening angle built around growth, efficiency, or cost reduction is likely to fall flat or even read as tone-deaf. A more promising entry point may be to approach the conversation through the lens of measurable environmental impact and mission integrity — for example, framing satchell.ai's value as helping Patagonia strengthen the credibility and rigor of its sustainability claims (supply-chain traceability, carbon-neutrality progress tracking, circular-economy program data) rather than as a productivity or digital-transformation play. This angle also sidesteps the current gap in knowing who the technology decision-maker is, since it could plausibly be pitched to a sustainability, supply-chain, or brand/impact executive rather than requiring a CIO/CTO contact we haven't yet identified. That said, this framing rests on several unverified assumptions (the mission-vs-efficiency friction theory, the ~2025 carbon-neutrality target's current status, and the absence of any known internal AI initiative), so Peter should weigh whether this angle matches his own read of the account before it's used in any outreach.",
+  "master": {
+    "target": "Patagonia",
+    "claims": [
+      {
+        "id": "C1",
+        "text": "Patagonia is a privately held outdoor apparel and gear company based in Ventura, California, founded by Yvon Chouinard in 1973.",
+        "category": "company overview",
+        "provenance": "✓✓",
+        "note": "Unchanged this round (final round). No new critique challenged this core fact; the dossier-wide caution about recollection-based ✓✓ tags (see new C47) applies generally but is not a specific conflict for this claim."
+      },
+      {
+        "id": "C2",
+        "text": "In September 2022, Yvon Chouinard transferred 100% of Patagonia's voting stock to the Patagonia Purpose Trust and all non-voting stock to Holdfast Collective (a nonprofit/501(c)(4)), so that profits not reinvested in the business go toward fighting the climate crisis.",
+        "category": "leadership/ownership structure",
+        "provenance": "✓✓",
+        "note": "Unchanged core fact. This round both agents independently proposed the same candidate named/dated source (see new C46: NYT/David Gelles, Sept 14 2022) for this and related claims, partially addressing the C45 sourcing-hygiene gap -- but neither agent actually loaded the article, so this remains recollection-based."
+      },
+      {
+        "id": "C3",
+        "text": "Patagonia's estimated annual revenue is roughly $1-1.5 billion, undated and likely traceable to reporting from around the September 2022 trust-transfer news cycle; this is a distinct metric from the separately-reported ~$3 billion company valuation cited at the time of the 2022 ownership transfer (see C27) and should not be conflated with it.",
+        "category": "financials",
+        "provenance": "✓✓",
+        "note": "Tag retained for the broad order-of-magnitude claim only. New this round: Counter's low-confidence recollection (see new C49) suggests the lower end (~$1B) may be more accurate than ~$1.5B. Still no dated primary source located by either agent after five rounds."
+      },
+      {
+        "id": "C4",
+        "text": "The trust/nonprofit ownership structure was explicitly designed to prevent a traditional sale, acquisition, or IPO of the company.",
+        "category": "financials/buying signal",
+        "provenance": "✓✓",
+        "note": "Unchanged this round."
+      },
+      {
+        "id": "C5",
+        "text": "Ryan Gellert has been CEO of Patagonia since 2020, previously having led its Europe, Middle East, and Africa operations.",
+        "category": "leadership",
+        "provenance": "✓✓",
+        "note": "Unchanged. Related pre-Patagonia career claims (C30, C41) remain disputed/conflicted -- see those entries."
+      },
+      {
+        "id": "C6",
+        "text": "Patagonia runs (or has run) the Footprint Chronicles program, tracking factory and supply-chain data for transparency; current name/status as of any recent date is unverified.",
+        "category": "culture-fit / pain points",
+        "provenance": "■",
+        "note": "Unchanged this round -- remains ■ after five full rounds. Both agents' final-round critiques reconfirm the underlying problem is that neither agent has ever actually loaded patagonia.com; the round-4 theory that the program was 'likely retired' is itself unverified recollection, not a confirmed fact. Do NOT name Footprint Chronicles in outreach materials without a live check. This is now a closed research loop for this exercise -- flag to Peter as requiring a live check before use, not as resolved either way."
+      },
+      {
+        "id": "C7",
+        "text": "Patagonia operates the Worn Wear resale/repair program as part of circular-economy and sustainability commitments, which creates operational/reverse-logistics challenges.",
+        "category": "pain-points",
+        "provenance": "✓",
+        "note": "Unchanged this round. The specific partner/branding details beneath this claim (C42, C43) remain unresolved or newly conflicted this round; this core, higher-level claim is unaffected."
+      },
+      {
+        "id": "C8",
+        "text": "Patagonia's omnichannel model (DTC e-commerce plus wholesale and global retail) likely implies a moderately complex tech stack (e.g., headless commerce/CMS), but no specific vendors or systems were confirmed.",
+        "category": "tech-stack",
+        "provenance": "⊕",
+        "note": "Unchanged inference-only status. Weakened rather than strengthened this round: C42, previously logged as the dossier's 'first concrete named third-party platform lead,' was downgraded to ■ after Prime's own recollection contradicted its prior eBay claim in favor of Yerdle. After five rounds, this claim remains pure inference with zero confirmed vendor names."
+      },
+      {
+        "id": "C9",
+        "text": "Key competitors in outdoor apparel/gear include The North Face (VF Corp), Arc'teryx (Amer Sports), REI (a member-owned consumer cooperative, not a standard corporation, which is both a major wholesale channel for Patagonia AND a private-label competitor), Columbia Sportswear, and Cotopaxi (a certified B Corp with explicit social-mission positioning, arguably a closer brand-identity analog to Patagonia than REI/Columbia on the mission-driven axis despite smaller scale). Arc'teryx's parent Amer Sports is now publicly traded (see C22).",
+        "category": "competitors",
+        "provenance": "✓",
+        "note": "Unchanged this round; no new corroboration surfaced for C40's Amer Sports ownership-consortium detail."
+      },
+      {
+        "id": "C10",
+        "text": "No direct public evidence was found of Patagonia currently procuring AI/IT consulting services, issuing RFPs, posting AI/ML job listings, or making executive statements about AI strategy.",
+        "category": "buying-signal",
+        "provenance": "✓✓",
+        "note": "Tag reflects that both agents' recollection-based processes independently found no evidence -- it does NOT mean this was verified via a live search. Counter's final-round critique rates the gap here as 'fatal' severity: across all five rounds, neither agent ever ran a dated, methodology-logged live search (job boards, LinkedIn, press). See new meta-finding C47. This must be disclosed to Peter as an UNVERIFIED ABSENCE requiring an actual live check before any outreach decision, not presented as a settled current-state finding."
+      },
+      {
+        "id": "C11",
+        "text": "Given Patagonia's stated commitments to supply-chain traceability and environmental impact measurement, it is a plausible (but unconfirmed) candidate for AI use cases in sustainability analytics, supply chain forecasting, or customer personalization.",
+        "category": "buying-signal / pain-points",
+        "provenance": "⊕",
+        "note": "Unchanged. C44 (carbon-neutrality target, upgraded this round) adds a sharper, still-unverified framing hook for this claim if ever sourced."
+      },
+      {
+        "id": "C12_REMOVED_NOTE",
+        "text": "[REMOVED] Prior claim regarding reported 2023-2024 layoffs/workforce reductions was dropped in round 2 after two consecutive rounds of failed primary-source verification. Retained only as an open question, not a standing claim.",
+        "category": "risk",
+        "provenance": "■",
+        "note": "Historical audit-trail entry only; no change this round. This precedent has now been invoked to remove C21 (round 3), C33 (round 4), and C25 (this round, final)."
+      },
+      {
+        "id": "C13",
+        "text": "General apparel-industry (not Patagonia-specific) criticism exists around labor-practice and sourcing issues such as Xinjiang cotton/synthetic materials; no Patagonia-specific incident, audit finding, lawsuit, or NGO report naming Patagonia has been located as a negative finding.",
+        "category": "risk",
+        "provenance": "■",
+        "note": "Remains unverifiable as a company-specific risk after five rounds -- this is the dossier's final-state position on this question. Treat as permanently open absent new evidence; do not use the removed C33 lead."
+      },
+      {
+        "id": "C14",
+        "text": "Patagonia's brand identity is strongly mission-driven and historically anti-consumerist, exemplified by its 2011 'Don't Buy This Jacket' NYT ad campaign and its stated mission 'We're in business to save our home planet.'",
+        "category": "culture-fit",
+        "provenance": "✓✓",
+        "note": "Unchanged this round."
+      },
+      {
+        "id": "C15",
+        "text": "This anti-consumerist, mission-driven brand identity may create friction with a growth- or efficiency-framed AI consulting pitch unless reframed around environmental/mission impact.",
+        "category": "culture-fit",
+        "provenance": "⊕",
+        "note": "Unchanged; still an interpretive judgment call needing Peter's input."
+      },
+      {
+        "id": "C16",
+        "text": "Patagonia leadership's public communications (CEO Gellert et al.) emphasize climate activism, 1% for the Planet, and environmental grantmaking over digital transformation or technology strategy messaging.",
+        "category": "leadership",
+        "provenance": "⊕",
+        "note": "Unchanged this round; remains a labeled impression pending firmer citation."
+      },
+      {
+        "id": "C17",
+        "text": "The trust/nonprofit ownership structure likely centralizes decision-making with a small executive/trust group, implying a slower, more relationship- and values-driven vendor sales cycle rather than a typical distributed procurement process.",
+        "category": "pain-points",
+        "provenance": "⊕",
+        "note": "Unchanged as an interpretive claim."
+      },
+      {
+        "id": "C18",
+        "text": "The nonprofit/trust ownership structure may reduce appetite for discretionary consulting/AI spend since there is no shareholder pressure for efficiency gains, and budget cycles may prioritize environmental grants over tech transformation.",
+        "category": "risk",
+        "provenance": "⊕",
+        "note": "Unchanged interpretive claim."
+      },
+      {
+        "id": "C19",
+        "text": "The dossier does not identify any named IT/technology decision-maker (CIO, CTO, VP Engineering/Digital) at Patagonia -- a significant gap for an AI-consulting sales dossier focused on buying signals.",
+        "category": "buying-signal",
+        "provenance": "✓",
+        "note": "Unchanged and now the dossier's single largest unresolved substantive gap after five full rounds. Both agents' final-round critiques flag this explicitly and independently as the biggest weakness in a dossier meant to support an AI-consulting pitch. No dedicated live search (LinkedIn, org chart, press) was ever run in any round."
+      },
+      {
+        "id": "C20",
+        "text": "Ultimate governance/budget authority likely sits with the Patagonia Purpose Trust board (reportedly controlled by Chouinard family members and close advisors) rather than solely with CEO Gellert, which may matter more than the CEO's public statements for a large discretionary vendor decision.",
+        "category": "leadership",
+        "provenance": "⊕",
+        "note": "Unchanged as a judgment call across all five rounds."
+      },
+      {
+        "id": "C21_REMOVED_NOTE",
+        "text": "[REMOVED] Prior claim estimating Patagonia's global employee headcount at roughly 3,000-4,000 has been dropped after three consecutive rounds with no citable source located by either agent. Retained only as an open question for possible future re-investigation, not as a standing claim.",
+        "category": "company overview",
+        "provenance": "■",
+        "note": "Historical audit-trail entry only; no change this round."
+      },
+      {
+        "id": "C22",
+        "text": "Arc'teryx's parent company Amer Sports completed an IPO on the NYSE (ticker: AS) in February 2024, shifting from private/PE-consortium ownership (Anta Sports-led group) to public markets.",
+        "category": "competitors",
+        "provenance": "✓✓",
+        "note": "Tag retained. Both agents' final-round critiques again independently reconfirmed the same Feb 2024 date, but neither performed a live SEC/IR pull across five rounds -- treat exact figures as recollection-consensus, not primary-source-verified."
+      },
+      {
+        "id": "C23",
+        "text": "Patagonia operates 'Patagonia Action Works,' a platform connecting customers/employees to grassroots environmental activist groups, reinforcing its mission-driven, activism-first brand identity.",
+        "category": "culture-fit",
+        "provenance": "✓✓",
+        "note": "Unchanged this round."
+      },
+      {
+        "id": "C24",
+        "text": "Yvon Chouinard co-founded '1% for the Planet' in 2002, an ongoing separate nonprofit commitment (1% of sales to environmental causes) that predates and complements the 2022 trust restructuring.",
+        "category": "culture-fit",
+        "provenance": "✓✓",
+        "note": "Unchanged this round; Counter's final-round critique again independently reconfirmed this fact."
+      },
+      {
+        "id": "C25_REMOVED_NOTE",
+        "text": "[REMOVED] Prior claim that the 2022 trust/nonprofit restructuring functioned partly as an estate-tax avoidance mechanism, per financial/tax-policy commentary, has been dropped in this final round after five consecutive rounds with no citable named/dated primary source located by either agent. Retained only as a dead open question, not a standing claim.",
+        "category": "risk",
+        "provenance": "■",
+        "note": "Removed per both Prime's and Counter's explicit, independent recommendation this round to apply the same removal precedent already used for C12, C21, and C33. C13 and C38 remain the accurate, conservative statements of what is and isn't known about this topic."
+      },
+      {
+        "id": "C26",
+        "text": "Patagonia's internal culture is historically shaped by Yvon Chouinard's 'Let My People Go Surfing' management philosophy (flexible hours, on-site childcare, activism time), relevant context for framing any vendor/consulting pitch as values- and employee-experience-driven rather than pure productivity/efficiency.",
+        "category": "culture-fit",
+        "provenance": "✓✓",
+        "note": "Unchanged this round."
+      },
+      {
+        "id": "C27",
+        "text": "Patagonia was reportedly valued at roughly $3 billion at the time of the September 2022 ownership transfer to the Trust/Holdfast Collective, per NYT-era press coverage -- a distinct metric from the company's separately-cited $1-1.5B annual revenue estimate (C3) and should not be conflated with it.",
+        "category": "financials",
+        "provenance": "✓✓",
+        "note": "Unchanged tag. This round both agents independently converged on the same specific candidate source (see new C46), which if live-confirmed would finally close the long-standing sourcing gap -- but this remains unverified recollection, not a pulled citation."
+      },
+      {
+        "id": "C28",
+        "text": "Patagonia operates Tin Shed Ventures, an in-house venture capital arm (active since roughly 2013) that makes small equity investments in early-stage sustainability/environmental-focused startups.",
+        "category": "buying-signal",
+        "provenance": "✓✓",
+        "note": "Unchanged this round."
+      },
+      {
+        "id": "C29",
+        "text": "Patagonia Provisions, Patagonia's food business line (launched ~2012), diversifies the company beyond apparel/gear into packaged/regenerative food products, adding operational complexity (different supply chains, retail channels) relevant to scoping any enterprise-wide consulting engagement.",
+        "category": "company overview",
+        "provenance": "✓✓",
+        "note": "Unchanged this round."
+      },
+      {
+        "id": "C30",
+        "text": "Ryan Gellert held a senior commercial leadership role at Black Diamond Equipment prior to joining Patagonia. His exact title there remains genuinely disputed after five rounds of conflicting recollection -- variously recalled as 'CEO,' 'General Manager,' 'President,' and now, per a new Prime finding this round, possibly specifically 'President of Black Diamond Equipment' as a subsidiary-brand title distinct from any Clarus Corporation parent-company CEO role. No official Patagonia bio or press release has ever been pulled to confirm any of these.",
+        "category": "leadership",
+        "provenance": "■",
+        "note": "Remains ■ in this final round. Prime's new subsidiary-vs-parent theory adds a plausible distinguishing detail but does not resolve the underlying conflict -- it is still pure recollection with zero primary-source verification across five rounds. Both agents explicitly warn this may reflect correlated AI training-data error. Do NOT use any specific title in outreach until Gellert's official Patagonia bio page or a Black Diamond/Clarus press release is actually pulled -- this is the dossier's final position on this question."
+      },
+      {
+        "id": "C31",
+        "text": "Patagonia's current mission statement, 'We're in business to save our home planet,' was formally adopted around 2018-2019, replacing a longer prior statement ('Build the best product, cause no unnecessary harm, use business to inspire and implement solutions to the environmental crisis'). This evolution could be a useful narrative data point for framing a pitch around Patagonia's changing self-positioning over time.",
+        "category": "culture-fit",
+        "provenance": "✓✓",
+        "note": "Unchanged this round."
+      },
+      {
+        "id": "C32",
+        "text": "Holdfast Collective, the 501(c)(4) that received the non-voting stock in the 2022 restructuring, is legally permitted to engage in political spending and lobbying, unlike a standard 501(c)(3) charity -- a structural detail that was reportedly a point of contemporaneous tax/policy commentary distinguishing this from a conventional charitable donation.",
+        "category": "risk",
+        "provenance": "✓✓",
+        "note": "Unchanged this round. Note the adjacent tax-commentary claim it was meant to support (C25) has now been removed after five unsourced rounds; C32 itself remains an independently corroborated structural fact regardless."
+      },
+      {
+        "id": "C33_REMOVED_NOTE",
+        "text": "[REMOVED] Prior claim that Patagonia made public statements distancing itself from Xinjiang cotton sourcing during 2020-2021 has been dropped after four consecutive rounds with no citable primary source located by either agent, and an explicit conflation risk with other brands (Adidas, H&M, Nike, Uniqlo) that did make such statements. Retained only as an open question for possible future re-investigation, not as a standing claim.",
+        "category": "risk",
+        "provenance": "■",
+        "note": "Historical audit-trail entry only; no change this round."
+      },
+      {
+        "id": "C34",
+        "text": "Amer Sports' February 2024 NYSE IPO priced at approximately $13/share (below the marketed $16-18 range), raising roughly $1.3-1.4 billion, offering a scale/valuation reference point for a direct competitor's parent versus Patagonia's opaque, non-disclosed financials.",
+        "category": "financials",
+        "provenance": "✓✓",
+        "note": "Tag retained. Both agents' final-round critiques again independently reconfirmed the same pricing and proceeds figures -- reinforcing but not newly verifying via any live SEC/IR pull across five rounds."
+      },
+      {
+        "id": "C35",
+        "text": "Ryan Gellert's predecessor as Patagonia CEO was Rose Marcario, who led the company from roughly 2014 to 2020 and was known for high-profile activist decisions, including closing all Patagonia stores on U.S. Election Day 2016.",
+        "category": "leadership",
+        "provenance": "✓✓",
+        "note": "Unchanged this round."
+      },
+      {
+        "id": "C36",
+        "text": "Patagonia sued the Trump administration in 2017 over the reduction of the Bears Ears and Grand Staircase-Escalante National Monuments, publicly displaying a black banner on its homepage reading 'The President Stole Your Land' -- a high-profile example of activism-first brand identity relevant to culture-fit framing.",
+        "category": "culture-fit",
+        "provenance": "✓✓",
+        "note": "Unchanged this round; Counter's final-round critique again independently reconfirmed the lawsuit, monuments, year, and banner wording."
+      },
+      {
+        "id": "C37",
+        "text": "A recurring critique of the 2022 restructuring in some commentary is that the Chouinard family retains effective governance control via seats on/close ties to the Patagonia Purpose Trust board, even though they no longer hold direct equity -- i.e., 'giving away ownership' is distinct from 'giving away control,' directly bearing on C20's point about where real vendor/budget decision authority sits.",
+        "category": "leadership",
+        "provenance": "⊕",
+        "note": "Unchanged this round; still Prime-only, low confidence, not tied to a specific named outlet."
+      },
+      {
+        "id": "C38",
+        "text": "The Chouinard family reportedly paid a gift tax in connection with the 2022 transfer to Holdfast Collective, with Prime recalling a figure of roughly $17 million and Counter independently recalling roughly $17.5 million -- close but not identical figures, both unsourced.",
+        "category": "risk",
+        "provenance": "■",
+        "note": "Unchanged this round; remains shaky/unverifiable given the near-but-not-exact figures and lack of any named source. This is now the primary surviving vehicle for the tax-commentary line of inquiry following C25's removal."
+      },
+      {
+        "id": "C39",
+        "text": "In the 2022 restructuring, the voting stock transferred to the Patagonia Purpose Trust reportedly represented only about 2% of Patagonia's total equity, while the non-voting stock transferred to Holdfast Collective represented the remaining ~98% of economic value -- meaning the Trust controls governance/decision-making with a small equity slice while a political-spending-capable nonprofit holds nearly all economic interest.",
+        "category": "leadership",
+        "provenance": "✓✓",
+        "note": "Unchanged tag this round. Both agents independently proposed the same candidate underlying source this round (see new C46), adding sharper but still-unverified texture."
+      },
+      {
+        "id": "C40",
+        "text": "Amer Sports' pre-IPO ownership consortium reportedly included Anta Sports, FountainVest Partners, Anamered Investments (associated with Lululemon founder Chip Wilson), and Tencent, alongside other investors.",
+        "category": "competitors",
+        "provenance": "✓",
+        "note": "Unchanged this round; still Counter-only, low confidence, not independently checked by Prime in any round."
+      },
+      {
+        "id": "C41",
+        "text": "Ryan Gellert's pre-Patagonia career reportedly also included a stint as CEO of Mammut Sports Group and an earlier role at Timberland, in addition to his time at Black Diamond Equipment/Clarus Corporation, before leading Patagonia's EMEA operations and later becoming global CEO in 2020.",
+        "category": "leadership",
+        "provenance": "■",
+        "note": "Downgraded from ✓ to ■ this round: Counter's critique explicitly and independently contradicts this claim, stating its own recollection of Gellert's career path does not include Mammut or Timberland and points solely to Black Diamond/Clarus Corporation before Patagonia EMEA leadership. This is now a genuine cross-agent conflict rather than an unverified single-agent claim -- both agents flag it as a plausible conflation/hallucination risk with another outdoor-industry executive's biography. Do not use in any bio or pitch material."
+      },
+      {
+        "id": "C42",
+        "text": "Patagonia partnered with a third-party platform around 2017 to power/promote its Worn Wear online resale marketplace -- Prime's original recollection named eBay, but Prime's own critique this round reversed that recollection in favor of Yerdle (Yerdle Recommerce) as the more likely trade-press-reported partner.",
+        "category": "tech-stack",
+        "provenance": "■",
+        "note": "Downgraded from ✓ to ■ this round: this is a same-agent reversal (Prime contradicting its own prior-round claim) surfaced via independent recollection, constituting a genuine unresolved conflict rather than corroboration. Neither eBay nor Yerdle has been confirmed via a live source pull across two rounds now. C8's tech-stack claim, which had cited this as its 'first concrete lead,' is correspondingly weakened. Do not cite either name to Peter without a live source pull."
+      },
+      {
+        "id": "C43",
+        "text": "Patagonia's Worn Wear resale/trade-in program appears to have been formally branded and expanded around 2017, though the underlying repair ethos predates that year.",
+        "category": "pain-points",
+        "provenance": "✓",
+        "note": "Unchanged this round, Counter-only, low confidence, not cross-checked against a dated source. Overlaps in timing with the now-disputed C42 but is a distinct, unconfirmed claim about branding/expansion rather than a specific partner."
+      },
+      {
+        "id": "C44",
+        "text": "Patagonia is reported to have pursued a self-imposed carbon-neutrality target dated around 2025, which if accurate would be a relevant, time-bound sustainability commitment for framing an environmental-analytics or supply-chain-forecasting AI pitch.",
+        "category": "pain-points",
+        "provenance": "✓✓",
+        "note": "Upgraded from ✓ to ✓✓ this round: Prime's critique independently reconfirmed the same ~2025 carbon-neutrality target from its own recollection, matching Counter's original low-confidence claim without referencing Counter's text. Still no primary source (press release or sustainability report) cited by either agent -- exact framing and current status (met/missed/revised) remain unverified."
+      },
+      {
+        "id": "C45",
+        "text": "Across four (now five) rounds, neither agent had quoted, linked, or named a specific dated article for the September 2022 ownership-transfer reporting that underlies several core claims (C2, C27, C32, C38, C39) -- this is a sourcing-hygiene gap in the dossier's own process rather than a new fact about Patagonia.",
+        "category": "risk",
+        "provenance": "✓",
+        "note": "Unchanged tag this round, but substantively addressed: both agents independently proposed the same candidate citation this round (see new C46), partially closing this gap in substance even though the tag reflects that this remains a single, unresolved meta-observation about process rather than a verified fix."
+      },
+      {
+        "id": "C46",
+        "text": "A specific candidate named/dated source for the September 2022 restructuring reporting underlying C2/C27/C32/C38/C39 was independently proposed by both agents in this final round: David Gelles, 'Billionaire No More: Patagonia Founder Gives Away the Company,' The New York Times, published on or around September 14, 2022.",
+        "category": "financials/leadership",
+        "provenance": "✓✓",
+        "note": "New this round. Both Prime and Counter, working independently, converged on the identical author name, headline, and publication date for the likely source underlying the Sept 2022 restructuring cluster, partially addressing the long-standing C45 sourcing-hygiene gap. However, both agents explicitly caveat this is recollection-based only -- NEITHER agent actually loaded, browsed, or quoted from this article in this or any prior round. The ✓✓ tag reflects genuine cross-agent recollection convergence on a specific citable candidate, NOT confirmation that the article exists exactly as described or that its contents match the dossier's figures. A live pull of this exact article is required before citing it as a source to Peter."
+      },
+      {
+        "id": "C47",
+        "text": "Across all five rounds of this dossier-building exercise, neither agent ever performed an actual live web search, browse, or tool-assisted lookup; every corroboration and every prior '✓✓' upgrade in this dossier has been the product of two AI agents' independently converging recollections (likely drawn from overlapping/correlated training data), not genuine independent human-sourced OSINT verification.",
+        "category": "risk",
+        "provenance": "✓✓",
+        "note": "New this round. Both agents independently and explicitly flagged this exact structural limitation as the single most important takeaway of their final-round reviewer notes, without prompting from each other -- a corroborated meta-finding about the dossier's own evidentiary process, not a new fact about Patagonia. This MUST be disclosed prominently to Peter before any outreach or deal-sizing decision is made using this dossier: every ✓✓ tag in this document should be read as 'high cross-agent recollection consensus,' not as 'independently source-verified via live lookup.'"
+      },
+      {
+        "id": "C49",
+        "text": "Contemporaneous 2022 press coverage may have described Patagonia's annual revenue as roughly '$1 billion' (with about $100 million/year in profit now redirected to Holdfast Collective), suggesting the lower end of C3's $1-1.5B range may be more accurate than the ~$1.5B figure emphasized in earlier rounds.",
+        "category": "financials",
+        "provenance": "✓",
+        "note": "New this round, Counter-only, low confidence, general recollection not independently checked by Prime this round. Adds a countervailing data point to C3's range but does not resolve the exact figure -- still no dated primary source located by either agent after five rounds."
+      }
+    ],
+    "open_questions": [
+      "FINAL-ROUND STATUS: Who holds actual IT/technology decision-making authority at Patagonia (named CIO/CTO/VP Digital or equivalent)? (C19) -- unresolved after all five rounds; no live search was ever run by either agent. This is the dossier's single biggest substantive gap for an AI-consulting pitch and must be closed by an actual live LinkedIn/press/org-chart search before outreach.",
+      "FINAL-ROUND STATUS: Can the negative AI buying-signal finding (C10) be re-run as an explicitly dated, methodology-logged live search? Never executed across five rounds -- treat as an open, unverified question, not a settled finding, before any outreach decision.",
+      "Is there any primary source at all for the reported 2023-2024 layoffs claim (formerly C12, removed round 2)? Treat as permanently dead absent new evidence.",
+      "What is Patagonia's actual current employee headcount, from a citable source? (Formerly C21, removed round 3.) Treat as dead unless a source surfaces.",
+      "Can C13 (Xinjiang/labor sourcing) be resolved either direction? The favorable distancing-statement lead (formerly C33) was removed in round 4 after four unsourced rounds; C13 remains the dossier's permanent, conservative final position absent new sourced evidence.",
+      "What is the current, actively-maintained name/status of Patagonia's supply-chain transparency program (formerly branded Footprint Chronicles, C6)? Never resolved across five rounds -- requires an actual live load of patagonia.com; this is now a closed research loop for this exercise and must be flagged to Peter as un-checked.",
+      "What is the actual composition and decision authority of the Patagonia Purpose Trust board relative to CEO Gellert's operating team, and does the Chouinard family retain effective governance control (C20, C37) despite the reported 2%/98% voting/non-voting equity split (C39, ✓✓)? Unresolved after five rounds.",
+      "Can the candidate NYT/David Gelles article (new C46, Sept 14 2022) actually be pulled and confirmed, and does its content match the figures in C2, C3, C27, C32, C38, and C39? This is the dossier's best remaining lead for closing the C45 sourcing gap but was never live-verified in five rounds.",
+      "Does Patagonia have any internal AI/ML initiatives, job postings, or technology roadmap not visible via public search? Never actually checked live in five rounds.",
+      "Which specific tech stack/vendors does Patagonia currently use for e-commerce, CMS, and supply-chain systems? C8 remains inference-only; the one candidate lead (C42, Worn Wear resale partner) is now itself disputed (eBay vs. Yerdle) rather than resolved.",
+      "Can the Amer Sports Feb 2024 IPO (C22/C34) and pre-IPO ownership consortium (C40) be confirmed via a live primary source (IR page, SEC filing, major financial outlet)? Never done across five rounds despite repeated cross-agent recollection convergence.",
+      "What was Ryan Gellert's actual title at Black Diamond Equipment -- CEO, General Manager, President, or 'President of Black Diamond Equipment' specifically as a subsidiary title (new theory this round)? Genuinely unresolved after five rounds of conflicting recollection (C30); requires an official Patagonia bio or Black Diamond/Clarus press release before any title is used in outreach.",
+      "Did Ryan Gellert work at Mammut Sports Group or Timberland (C41)? Now actively contradicted by Counter's independent recollection this round -- treat as a suspect, unverified detail, not merely 'unconfirmed,' pending an authoritative bio pull.",
+      "Can Rose Marcario's CEO tenure dates and the Bears Ears lawsuit/banner details (C35, C36, both ✓✓) be confirmed via a dated press source, even though cross-agent recollection has converged twice now?",
+      "Are Tin Shed Ventures (C28) or Patagonia Provisions (C29) relevant to scoping an AI/consulting engagement, or are they tangential to the core apparel/e-commerce business Peter would be pitching into? Unresolved judgment call for Peter.",
+      "Is the reported ~2025 self-imposed carbon-neutrality target (C44, upgraded to ✓✓ this round) accurate, and what is its current status (met/missed/revised)? No primary source located in five rounds.",
+      "Can the Worn Wear resale-partner question (C42: eBay vs. Yerdle) and/or the ~2017 branding expansion (C43) be verified via a dated press release or trade article? Actively disputed, not just unverified, as of this final round.",
+      "STRUCTURAL/PROCESS QUESTION (new, C47): Given that no claim in this dossier -- including every ✓✓-tagged claim -- has been verified via an actual live source pull across all five rounds, should this entire dossier be treated as a directional briefing only, pending a genuine live-search verification pass, before being used for outreach or deal-sizing with Pethis dossier's word: Peter?"
+    ],
+    "round_summary": "Final round (5 of 5). Changes made: (1) REMOVED C25 (estate-tax-avoidance commentary) per both agents' explicit, independent agreement to apply the same removal precedent already used for C12, C21, and C33 -- five rounds with no primary source. (2) DOWNGRADED C41 (Gellert's reported Mammut/Timberland stints) from ✓ to ■ after Counter's critique explicitly contradicted it with its own independent recollection, turning an unverified single-agent claim into a genuine cross-agent conflict and a flagged possible hallucination/conflation. (3) DOWNGRADED C42 (Worn Wear resale partner) from ✓ to ■ after Prime's own critique reversed its prior-round 'eBay' claim in favor of 'Yerdle,' a same-agent contradiction that weakens C8's tech-stack inference rather than strengthening it. (4) UPGRADED C44 (~2025 carbon-neutrality target) from ✓ to ✓✓ after Prime independently reconfirmed Counter's original recollection. (5) ADDED three new claims: C46 (both agents independently proposed the same candidate named/dated source -- NYT/David Gelles, Sept 14 2022 -- for the Sept 2022 restructuring cluster, tagged ✓✓ for recollection convergence but explicitly NOT live-verified), C47 (a corroborated meta-finding, tagged ✓✓, that neither agent performed any live web search across all five rounds and that every ✓✓ tag in this dossier reflects cross-agent recollection consensus rather than independent source verification -- flagged as the single most important disclosure for Peter), and C49 (Counter-only, low-confidence recollection that Patagonia's 2022-era revenue may have been closer to $1B than $1.5B). Claims REMAINING FLAGGED/UNRESOLVED at final delivery: C6 (Footprint Chronicles status, ■), C10 (AI buying-signal negative, ✓✓ but explicitly caveated as unverified-absence), C13 (Xinjiang labor risk, ■), C19 (no named IT decision-maker, ✓ but the dossier's biggest substantive gap), C30 (Gellert's Black Diamond title, ■, now with a fourth candidate theory), C38 (gift-tax figure, ■), C40 (Amer Sports consortium, single-agent ✓), and C45 (sourcing-hygiene gap, ✓, now partially but not fully addressed by C46). No claim reached ✓✓ this round through mere self-reaffirmation; C44's upgrade required genuine independent reconfirmation, and C46/C47 required genuine independent parallel discovery by both agents. Overall final assessment: the dossier is directionally strong and well-corroborated (via repeated, genuine cross-agent recollection convergence) on Patagonia's ownership structure, mission-driven culture, and activism history (C2, C14, C23, C24, C26, C31, C35, C36, C39), but remains structurally thin on financials, tech-stack, and named decision-makers -- and, per the new C47 finding, NO claim in this five-round exercise, including ✓✓-tagged ones, has ever been confirmed via an actual live source pull. This limitation must be disclosed to Peter explicitly and prominently before the dossier is used for outreach or deal-sizing."
+  },
+  "round_logs": [
+    {
+      "round": 1,
+      "summary": "This round resolved some tagging questions and left several deliberately unresolved per the audit-trail rule. Upgraded: C14 ('Don't Buy This Jacket'/mission statement) moved from ✓ to ✓✓ because Prime's independent critique-round knowledge check reconfirmed Counter's original finding without prompting -- genuine cross-agent corroboration. New cross-corroborated claim added: C22 (Amer Sports NYSE IPO, Feb 2024) enters at ✓✓ because both Prime and Counter independently raised it this round. Downgraded: C16 (leadership messaging emphasizing activism over tech strategy) moved from ✓ to ⊕ because Prime's critique found the sourcing too thin (impression, not documented citation) -- recast as a labeled impression per the critique's explicit recommendation. Still flagged/unresolved: C12 (2023-2024 layoffs) and C13 (Xinjiang/labor sourcing) remain ■ after both agents ran follow-up searches this round and still found no primary source -- these are now flagged for likely removal or heavy caveating next round rather than indefinite carry-forward. C10 (no AI buying-signal evidence) keeps its ✓✓ tag but now carries an explicit durability caveat (point-in-time, undated, no logged methodology) per Prime's critique. C3 (revenue estimate), C6 (Footprint Chronicles branding), and C9 (competitor list) had their notes/text updated with staleness and framing corrections (REI's dual partner/competitor role; Amer Sports now public) without changing their tags, since the underlying corroboration status didn't change. Six new claims were added from this round's findings: C19 (no named IT decision-maker -- a structural gap, ✓), C20 (Trust board governance vs. CEO authority, ⊕), C21 (employee headcount estimate, ■ -- no source), C23 (Patagonia Action Works, ✓), C24 (1% for the Planet founding, ✓), C25 (tax/estate-planning commentary on the 2022 restructuring, ■ -- recollection only, no source), and C26 ('Let My People Go Surfing' management philosophy, ✓). No outright factual contradictions emerged between the two critiques this round -- consistent with prior rounds, the agents continue to agree on core facts and diverge mainly in interpretive framing and in which single-sourced gaps they chose to chase. The central unresolved gap remains unchanged: the dossier still cannot identify a named technology decision-maker or any concrete AI/IT buying signal at Patagonia, which is now explicitly flagged as claim C19 and remains the top priority for round 2.",
+      "claim_count": 26,
+      "open_question_count": 10
+    },
+    {
+      "round": 2,
+      "summary": "Three claims were upgraded to ✓✓ this round based on genuine independent cross-agent corroboration surfaced in both critiques: C1 (founding facts), C4 (trust structure preventing sale/IPO, via independent recall of the same Chouinard letter), and C24 (1% for the Planet founding details). C3 was revised (not re-tagged) to explicitly separate the $1-1.5B revenue estimate from a distinct ~$3B 2022 valuation figure, per Prime's correction flagging a conflation risk; the valuation figure was split out as new claim C27. C6's staleness concern was reinforced by a second independent recollection (Prime), keeping its ✓ tag but strengthening the caveat against citing 'Footprint Chronicles' by name until the live site is checked. C9 was revised to add Cotopaxi and REI's cooperative legal structure per Prime's correction, tag unchanged (✓, Prime-only). C22 retained its ✓✓ tag per the schema's definition but now carries an explicit caveat from Counter that the corroboration reflects shared recollection rather than primary-source verification, with a live-check recommended before delivery. C12 (2023-2024 layoffs) was removed from the active claims list entirely -- not merely re-flagged -- after both agents explicitly recommended removal following two consecutive rounds of failed primary-source verification; it is preserved only as an open question. C21 (headcount) and C25 (tax-avoidance commentary) remain flagged ■ with strengthened caveats but were not removed, since neither agent used explicit 'outright removal' language for these as they did for C12. C13 remains ■ but now has a related low-confidence counter-lead (C33) that could eventually flip its framing if sourced. Eight new claims were added: C27 (2022 ~$3B valuation, ✓), C28 (Tin Shed Ventures, ✓), C29 (Patagonia Provisions food line, ✓), C30 (Gellert's Black Diamond CEO background, ✓), C31 (2018-2019 mission statement evolution, ✓), C32 (Holdfast Collective's 501(c)(4) political-spending capacity, ✓), C33 (possible Patagonia-specific Xinjiang distancing statement, ■, unverified), and C34 (Amer Sports IPO pricing detail, ✓). No outright new factual contradictions emerged this round; both agents continue to agree on the core factual spine while diverging mainly on which single-sourced leads to chase and how strictly to caveat aging/undated figures. The dossier's top unresolved priorities remain unchanged from round 1: no named IT/tech decision-maker (C19), no dated re-check of the AI buying-signal negative (C10), and now a shorter but still real list of shaky/unverifiable claims (C13, C21, C25, C33) requiring either a primary source or removal in round 3.",
+      "claim_count": 34,
+      "open_question_count": 15
+    },
+    {
+      "round": 3,
+      "summary": "Round 3 resolved several corroboration-status questions and made one removal. Upgrades to ✓✓ (all based on genuine independent cross-agent recollection surfaced in both critiques, not self-reaffirmation): C23 (Patagonia Action Works), C26 ('Let My People Go Surfing'), C31 (2018-2019 mission statement evolution), C32 (Holdfast Collective's 501(c)(4) status), C34 (Amer Sports IPO pricing specifics), and C30 (which was also substantively corrected -- both agents independently concluded Gellert's Black Diamond title was likely 'General Manager,' not 'CEO' as originally stated, so the claim text itself was revised alongside the upgrade). C21 (headcount, 3,000-4,000 estimate) was removed from the active claims list this round following the C12 precedent, per Prime's explicit call to apply that removal discipline now rather than carry a fourth caveat cycle; Counter's phrasing was slightly more conservative ('round 4 unless sourced') but did not object to the underlying judgment that the claim has reached the same unresolved threshold as C12. C13, C25, and C33 remain flagged ■ with no resolution this round; C33 is now explicitly marked for likely removal in round 4 if still unsourced, matching the C12/C21 pattern. C6 (Footprint Chronicles) remains ✓ but its note was tightened per Prime's instruction to stop re-flagging the same guess a fourth time without action -- it must be presented to Peter as 'unverified as of round 3' rather than cited by name. C22 retains ✓✓ but its note now explicitly generalizes the caution (raised by both agents) that recollection-based convergence across two agents is weaker evidence than the ✓✓ symbol implies, particularly for well-known public facts neither agent has verified via primary source -- this caution now applies dossier-wide to similarly-sourced ✓✓ claims. Six new claims were added: C35 (Rose Marcario's CEO tenure and 2016 Election Day store closures, Prime-only, ✓), C36 (2017 Bears Ears lawsuit and homepage banner, Prime-only, ✓), C37 (Chouinard family's possible retained governance control via trust board ties despite ceding equity, Prime-only, ⊕), C38 (reported Chouinard family gift-tax figure, ~$17M per Prime vs ~$17.5M per Counter -- close but not identical, unsourced, tagged ■ rather than corroborated), C39 (2%/98% voting/non-voting equity split in the 2022 restructuring, Counter-only, ✓), and C40 (Amer Sports' pre-IPO ownership consortium members, Counter-only, ✓). No new outright factual contradictions emerged this round beyond the C30 title correction. The dossier's top unresolved priorities are narrowing but unchanged in kind: still no named IT/tech decision-maker (C19), still no dated re-check of the AI buying-signal negative (C10), still no live verification of Footprint Chronicles' current status (C6), and a shrinking set of shaky/unverifiable claims (C13, C25, C33, C38) now carrying explicit removal thresholds for round 4 absent a primary source.",
+      "claim_count": 40,
+      "open_question_count": 15
+    },
+    {
+      "round": 4,
+      "summary": "Round 4 executed on several commitments flagged in round 3 rather than generating much speculative new material, per both agents' explicit push to resolve rather than re-caveat. Resolved/changed this round: (1) C33 (Xinjiang distancing-statement lead) was REMOVED per both agents' independent, explicit recommendation to apply the same removal precedent already used for C12 and C21 -- four rounds with no primary source and a real conflation risk with other brands; retained only as a dead open question. (2) C30 (Gellert's Black Diamond title) was DOWNGRADED from ✓✓ back to ■ after Prime introduced a third candidate title ('President') and Counter independently voiced a low-confidence lean toward the same, turning last round's apparent correction into a genuine three-way conflict with zero primary-source verification across four rounds -- do not use any title in outreach. (3) C6 (Footprint Chronicles) was ESCALATED from ✓ to ■ per Prime's reasoning that the program was likely retired/absorbed years ago, meaning it risks being actively misleading rather than merely stale; Counter concurred the four-round-old staleness flag needs a live patagonia.com check, not another caveat. Five claims were UPGRADED to ✓✓ based on genuine, independently-surfaced (not self-referential) cross-agent recollection convergence this round: C27 (~$3B 2022 valuation), C28 (Tin Shed Ventures), C29 (Patagonia Provisions), C35 (Rose Marcario tenure/2016 store closures), C36 (2017 Bears Ears lawsuit/banner), and C39 (2%/98% equity split, upgraded via Prime's independent confirmation of Counter's original claim). C25 (estate-tax-avoidance commentary) and C13 (Xinjiang labor-practice risk) remain ■ and unresolved, with C25 now explicitly flagged for likely removal in round 5 matching the C12/C21/C33 precedent if still unsourced. C10 (no AI buying signals) and C6 remain the dossier's flagged top-priority gaps needing an actual live/dated search rather than further recollection. Five new claims were added: C41 (Gellert's fuller pre-Patagonia career at Mammut/Timberland, Prime-only, ✓), C42 (2017 Worn Wear x eBay partnership, Prime-only, ✓), C43 (2017 Worn Wear formal branding/expansion, Counter-only, ✓), C44 (possible ~2025 self-imposed carbon-neutrality target, Counter-only, ✓), and C45 (a new meta-finding: no round has produced a named, dated source for the Sept 2022 restructuring reporting underlying C2/C27/C32/C38/C39, Counter-only, ✓). No claim reached ✓✓ purely through same-round self-reaffirmation; all upgrades required genuinely independent, unprompted recollection from the other agent. The dossier's standing top priorities for round 5 are unchanged in kind but now more urgent: no named IT/tech decision-maker (C19), no dated re-check of the AI buying-signal negative (C10), no live verification of the transparency-program status (C6, now ■), no resolution on C25 before its removal threshold, and -- per the new C45 finding -- no single named/dated article yet located for the foundational Sept 2022 restructuring coverage that a growing cluster of claims rests upon.",
+      "claim_count": 45,
+      "open_question_count": 18
+    },
+    {
+      "round": 5,
+      "summary": "Final round (5 of 5). Changes made: (1) REMOVED C25 (estate-tax-avoidance commentary) per both agents' explicit, independent agreement to apply the same removal precedent already used for C12, C21, and C33 -- five rounds with no primary source. (2) DOWNGRADED C41 (Gellert's reported Mammut/Timberland stints) from ✓ to ■ after Counter's critique explicitly contradicted it with its own independent recollection, turning an unverified single-agent claim into a genuine cross-agent conflict and a flagged possible hallucination/conflation. (3) DOWNGRADED C42 (Worn Wear resale partner) from ✓ to ■ after Prime's own critique reversed its prior-round 'eBay' claim in favor of 'Yerdle,' a same-agent contradiction that weakens C8's tech-stack inference rather than strengthening it. (4) UPGRADED C44 (~2025 carbon-neutrality target) from ✓ to ✓✓ after Prime independently reconfirmed Counter's original recollection. (5) ADDED three new claims: C46 (both agents independently proposed the same candidate named/dated source -- NYT/David Gelles, Sept 14 2022 -- for the Sept 2022 restructuring cluster, tagged ✓✓ for recollection convergence but explicitly NOT live-verified), C47 (a corroborated meta-finding, tagged ✓✓, that neither agent performed any live web search across all five rounds and that every ✓✓ tag in this dossier reflects cross-agent recollection consensus rather than independent source verification -- flagged as the single most important disclosure for Peter), and C49 (Counter-only, low-confidence recollection that Patagonia's 2022-era revenue may have been closer to $1B than $1.5B). Claims REMAINING FLAGGED/UNRESOLVED at final delivery: C6 (Footprint Chronicles status, ■), C10 (AI buying-signal negative, ✓✓ but explicitly caveated as unverified-absence), C13 (Xinjiang labor risk, ■), C19 (no named IT decision-maker, ✓ but the dossier's biggest substantive gap), C30 (Gellert's Black Diamond title, ■, now with a fourth candidate theory), C38 (gift-tax figure, ■), C40 (Amer Sports consortium, single-agent ✓), and C45 (sourcing-hygiene gap, ✓, now partially but not fully addressed by C46). No claim reached ✓✓ this round through mere self-reaffirmation; C44's upgrade required genuine independent reconfirmation, and C46/C47 required genuine independent parallel discovery by both agents. Overall final assessment: the dossier is directionally strong and well-corroborated (via repeated, genuine cross-agent recollection convergence) on Patagonia's ownership structure, mission-driven culture, and activism history (C2, C14, C23, C24, C26, C31, C35, C36, C39), but remains structurally thin on financials, tech-stack, and named decision-makers -- and, per the new C47 finding, NO claim in this five-round exercise, including ✓✓-tagged ones, has ever been confirmed via an actual live source pull. This limitation must be disclosed to Peter explicitly and prominently before the dossier is used for outreach or deal-sizing.",
+      "claim_count": 48,
+      "open_question_count": 18
+    }
+  ]
+}

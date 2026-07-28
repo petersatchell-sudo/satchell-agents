@@ -1,6 +1,6 @@
 # Dossier Engine (standalone port)
 
-**Category:** `research-intel` · **Status:** ported, unit-tested, NOT yet live-run · **Owner:** Peter Satchell / satchell.ai
+**Category:** `research-intel` · **Status:** ported, unit-tested, live-verified 2026-07-28 · **Owner:** Peter Satchell / satchell.ai
 
 ## What this is
 
@@ -20,15 +20,21 @@ scheduled job instead of only inside a Claude Code / Cowork session.
 |---|---|
 | Orchestration logic, schemas, prompts | Ported, syntax-verified |
 | `validate.py` output-integrity checks | **Unit-tested — 13/13 passing** (`test_validate.py`, no API needed) |
-| Actual end-to-end run against the real API | **Not yet done.** No API key was available in the sandbox this was built in. |
+| Actual end-to-end run against the real API | **Done — 2026-07-28.** Five-round run on target "Patagonia": 48 provenance-tagged claims, 18 escalated for arbitration, 24 min wall-clock. Output committed as `test-run.json`. |
+| Convergence across rounds | **Not achieved.** Five rounds is a fixed count, not a stopping criterion — see below. |
 
-Do not describe this as "shipped," "deployed," or "working in production"
-until you've run it at least once end-to-end with your own
-`ANTHROPIC_API_KEY` and read the output. Once you have, this is a strong,
-honest resume line — porting a multi-stage adversarial pipeline out of a
-tool-specific Workflow script into a standalone, tested CLI is real
-engineering. Before that first run, it's accurately described as "ported
-and unit-tested; live-verification pending."
+Live-verified 2026-07-28. "Ported and unit-tested; live-verification
+pending" is no longer the accurate description — a full five-round run
+completed and its output is checked in as `test-run.json`.
+
+What it is *not* yet: convergent. Two runs on the same target returned 46
+claims / 9 open questions and 48 claims / 18 open questions, and the second
+run's fifth round added three claims while closing no questions at all. So
+five rounds is a fixed count, not a stopping criterion. Treat run-to-run
+variance as expected, and treat the round-by-round process log — not the
+claim count — as the artifact worth auditing. Adding a real convergence
+check, stopping when the resolution rate flatlines, is the next honest
+improvement rather than a claim this version already earns.
 
 ## Design note — same-model, not cross-model
 

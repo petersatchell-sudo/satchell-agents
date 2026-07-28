@@ -24,7 +24,7 @@ Honest per-agent state, because "it's on GitHub" and "it's been run" are differe
 | Agent | State |
 |---|---|
 | `twin-crucible-dossier` (Workflow script) | Runs as a **Cowork/Claude Code Workflow script** — it executes when a Claude session with the `Workflow` tool invokes it, not as a standing service. |
-| `twin-crucible-dossier/standalone` | Ported to a plain Python CLI. `validate.py` is unit-tested (13/13). **End-to-end run against the live API not yet performed.** |
+| `twin-crucible-dossier/standalone` | Plain Python CLI, `validate.py` unit-tested (13/13). **Verified end to end against the live API 2026-07-28** — five-round run on target "Patagonia": 48 provenance-tagged claims, 18 escalated for arbitration, 24 min wall-clock. Output committed as `test-run.json`. Not convergent yet — see that agent's README. |
 | `authentic-touchstone` | Skill definition, portable across pipelines. Used as an embedded stage rather than a standing service. |
 | `repo-sentinel` | Stage 1 of 4 — manual, read-only. Run against this repo; see its checked-in scan reports. Scheduling and the classifier layer are not built. |
 | `ticket-triage-assistant` | Genericized from a system that ran on a live enterprise support queue through four internal versions. Published as an architecture, not a drop-in config. |

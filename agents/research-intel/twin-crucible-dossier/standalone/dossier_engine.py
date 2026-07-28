@@ -24,11 +24,16 @@ Usage:
     python dossier_engine.py --target "Acme Corp" --context "referred by a mutual contact"
     python dossier_engine.py --target "Acme Corp" --output result.json
 
-NOT YET LIVE-TESTED against the real API — no key is provisioned in the
-sandbox this was built in. Syntax-checked, and the output-integrity checks
-in validate.py are unit-tested (see test_validate.py) — but the actual API
-calls have never run. Run it once against a low-stakes target and read the
-output before this goes on a resume as "shipped" or "working."
+LIVE-VERIFIED 2026-07-28 against the real API: a full five-round run on
+target "Patagonia" returned 48 provenance-tagged claims and 18 questions
+escalated for human arbitration, in 24 minutes wall-clock. The
+output-integrity checks in validate.py are unit-tested separately (see
+test_validate.py).
+
+Known behaviour, not a bug: runs are not deterministic, and five rounds is
+not a convergence criterion. Two runs on the same target returned 46/9 and
+48/18 claims/open-questions, and one fifth round closed zero questions.
+The auditable artifact is the round-by-round process log, not the counts.
 """
 
 import argparse
@@ -52,6 +57,34 @@ MODEL = "claude-sonnet-5"
 # ---------------------------------------------------------------------------
 # Schemas — ported verbatim from twin-crucible-dossier.workflow.js
 # ---------------------------------------------------------------------------
+
+
+def _strict(schema: dict) -> dict:
+    """Enforce the structured-outputs JSON Schema subset, recursively.
+
+    The API requires two things of every schema it compiles into a grammar:
+      1. every object sets "additionalProperties": false
+      2. every property is listed in "required"
+
+    Miss either on any nested object and the request fails with a 400 before a
+    single token is generated. Applying it structurally rather than hand-writing
+    the flags on seven separate objects means a future schema edit can't
+    silently reintroduce the same failure by forgetting one.
+
+    Mutates in place and returns the schema, so shared sub-schemas (FINDING_ITEM
+    is referenced by two parents) are handled once and idempotently.
+    """
+    if not isinstance(schema, dict):
+        return schema
+    if schema.get("type") == "object":
+        schema["additionalProperties"] = False
+        properties = schema.get("properties", {})
+        schema["required"] = list(properties.keys())
+        for subschema in properties.values():
+            _strict(subschema)
+    elif schema.get("type") == "array":
+        _strict(schema.get("items", {}))
+    return schema
 
 FINDING_ITEM = {
     "type": "object",
@@ -141,6 +174,13 @@ MASTER_SCHEMA = {
     "required": ["target", "claims", "open_questions", "round_summary"],
 }
 
+# Apply the subset rules to every schema before any of them reach the API.
+# Note this makes "source" required on each finding — deliberate: an agent that
+# must always fill the field is forced to write "none found" rather than quietly
+# omit it, which is exactly the provenance discipline this pipeline exists for.
+for _schema in (RESEARCH_SCHEMA, CRITIQUE_SCHEMA, MASTER_SCHEMA):
+    _strict(_schema)
+
 PROVENANCE_RULES = (
     'Provenance tags (use exactly these symbols): "✓✓" = both agents '
     'independently corroborated it, "✓" = only one agent found it and it is '
@@ -158,7 +198,7 @@ async def call_agent(
     prompt: str,
     schema: dict | None = None,
     effort: str = "medium",
-    max_tokens: int = 4096,
+    max_tokens: int = 48000,
 ) -> dict | str:
     """One structured (or free-text) call to Claude. Mirrors the Workflow
     tool's agent() helper, including its effort param, which maps directly
@@ -176,8 +216,18 @@ async def call_agent(
         max_tokens=max_tokens,
         messages=[{"role": "user", "content": prompt}],
         output_config=output_config,
+        timeout=1800.0,
     )
     text = "".join(b.text for b in resp.content if b.type == "text")
+
+    # Catch truncation explicitly. The master dossier grows every round, so a
+    # late-round merge is the likely place to hit the ceiling — and truncated
+    # JSON surfaces as a confusing parse error rather than the real cause.
+    if resp.stop_reason == "max_tokens":
+        raise RuntimeError(
+            f"Response hit the {max_tokens}-token ceiling and was truncated. "
+            "Raise max_tokens for this call and re-run."
+        )
 
     if schema is None:
         return text
@@ -320,7 +370,7 @@ def main() -> None:
     result = asyncio.run(run_dossier(args.target, args.context))
 
     if args.output:
-        with open(args.output, "w") as f:
+        with open(args.output, "w", encoding="utf-8") as f:
             json.dump(result, f, indent=2, ensure_ascii=False)
         log(f"Saved full result to {args.output}")
     else:
