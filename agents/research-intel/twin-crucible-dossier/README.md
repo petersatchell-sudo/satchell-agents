@@ -38,6 +38,3 @@ Run this file as a Workflow with args = { target: "<company or person>", context
 
 The session will call the `Workflow` tool with `script` set to this file's contents (or `scriptPath` if it has already been loaded once in that session) and your `args`. It runs in the background and reports back with the full dossier, the final arbitration package, and the round-by-round process log.
 
-## Known issue
-
-There's a small typo carried over from the original draft: in the Red-Team Rounds loop, Prime's critique prompt says "CURRENT MASTER DOSSORY" where it should say "DOSSIER" (Counter's parallel prompt has it correct). It doesn't break anything functionally — it's descriptive text inside a prompt, not code — but it's a one-line fix whenever this gets touched next.
