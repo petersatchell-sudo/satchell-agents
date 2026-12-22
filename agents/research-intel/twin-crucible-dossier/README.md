@@ -37,4 +37,3 @@ Run this file as a Workflow with args = { target: "<company or person>", context
 ```
 
 The session will call the `Workflow` tool with `script` set to this file's contents (or `scriptPath` if it has already been loaded once in that session) and your `args`. It runs in the background and reports back with the full dossier, the final arbitration package, and the round-by-round process log.
-
