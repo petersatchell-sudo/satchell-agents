@@ -135,7 +135,7 @@ for (let i = 1; i <= 5; i++) {
   log(`Starting red-team round ${i}/5`)
   const [critiqueA, critiqueB] = await parallel([
     () => agent(
-      `Red-team round ${i} of 5. You are Research Agent "Prime". Adversarially review the CURRENT MASTER DOSSORY below — including claims your counterpart "Counter" contributed and anything added in a prior round. Your job is to find what's wrong, unverified, overreaching, stale, or missing. Do NOT rubber-stamp anything, including your own earlier work. Do independent follow-up research/verification via web search where it would actually change a claim's confidence. Surface any genuinely new, relevant findings too. ${PROVENANCE_RULES}
+      `Red-team round ${i} of 5. You are Research Agent "Prime". Adversarially review the CURRENT MASTER DOSSIER below — including claims your counterpart "Counter" contributed and anything added in a prior round. Your job is to find what's wrong, unverified, overreaching, stale, or missing. Do NOT rubber-stamp anything, including your own earlier work. Do independent follow-up research/verification via web search where it would actually change a claim's confidence. Surface any genuinely new, relevant findings too. ${PROVENANCE_RULES}
 TARGET: ${target}
 CURRENT MASTER: ${JSON.stringify(master)}
 Return per schema.`,

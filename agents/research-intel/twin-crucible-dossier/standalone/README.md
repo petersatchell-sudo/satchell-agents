@@ -23,7 +23,7 @@ packaging, per-claim provenance tagging — reimplemented as a plain Python
 CLI against the Anthropic SDK directly, so it runs from a terminal or a
 scheduled job instead of only inside a Claude Code / Cowork session.
 
-## Honest status — read this before it goes on a resume
+## Status
 
 | Piece | Status |
 |---|---|
@@ -31,10 +31,6 @@ scheduled job instead of only inside a Claude Code / Cowork session.
 | `validate.py` output-integrity checks | **Unit-tested — 13/13 passing** (`test_validate.py`, no API needed) |
 | Actual end-to-end run against the real API | **Done — 2026-07-28.** Five-round run on target "Patagonia": 48 provenance-tagged claims, 18 escalated for arbitration, 24 min wall-clock. Output committed as `test-run.json`. |
 | Convergence across rounds | **Not achieved.** Five rounds is a fixed count, not a stopping criterion — see below. |
-
-Live-verified 2026-07-28. "Ported and unit-tested; live-verification
-pending" is no longer the accurate description — a full five-round run
-completed and its output is checked in as `test-run.json`.
 
 What it is *not* yet: convergent. Two runs on the same target returned 46
 claims / 9 open questions and 48 claims / 18 open questions, and the second
@@ -48,13 +44,13 @@ improvement rather than a claim this version already earns.
 ## Design note — same-model, not cross-model
 
 "Prime" and "Counter" are two prompts sent to the *same* model (`claude-sonnet-5`
-by default) — not two different providers. The real Twin Crucible client
-engagements (TBS, etc.) used actual Claude + Gemini cross-model verification,
+by default) — not two different providers. Twin Crucible client
+engagements used actual Claude + Gemini cross-model verification,
 run by a human across two separate tools. That's real, and it's a different
 (and arguably stronger) design than this automated single-model script.
 
-**For a resume or an interview: call this "dual-agent adversarial
-verification," not "multi-model" or "cross-model."** The distinction matters
+**Accurately described as "dual-agent adversarial verification," not
+"multi-model" or "cross-model."** The distinction matters
 if anyone asks a follow-up question — this port doesn't call Gemini.
 Wiring in a real second model here is a legitimate next iteration if you
 want the automated version to match the client-proven design, not something
@@ -113,12 +109,6 @@ checks (unique claim IDs, valid provenance tags, non-empty required fields)
 that a JSON Schema alone won't catch. `dossier_engine.py` calls
 `validate_master()` after every merge step and logs (not blocks) any
 problems found — a safety net, not a gate.
-
-## Known deliberate change from the original
-
-The original Workflow-tool script had a typo carried into the Red-Team
-Rounds prompt: "CURRENT MASTER DOSSORY" instead of "DOSSIER" (tracked in the
-repo's `ROADMAP.md`). Fixed here as part of the port.
 
 ## What's NOT in this port yet
 

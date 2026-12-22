@@ -5,13 +5,10 @@ Dossier Engine — standalone port of twin-crucible-dossier.
 Runtime port only, per ROADMAP.md: "the architecture is already sound; this
 is a runtime port, not a redesign." Schemas, provenance rules, and prompts
 are kept as close to verbatim as possible against the original Workflow-tool
-script. One deliberate change: the "CURRENT MASTER DOSSORY" typo (tracked in
-ROADMAP.md) is fixed here to "DOSSIER."
-
-Design note (read before calling this "cross-model" anywhere, including a
-resume): this is a same-model, dual-persona adversarial design — "Prime" and
+script.
+Design note: this is a same-model, dual-persona adversarial design — "Prime" and
 "Counter" are two prompts sent to the same model, not two different model
-providers. The real Twin Crucible client engagements (e.g. TBS) used actual
+providers. Twin Crucible client engagements used actual
 Claude + Gemini cross-model verification, run by a human across two tools.
 That's a different operating mode from this automated single-model script.
 Accurate language for this artifact: "dual-agent adversarial verification,"
